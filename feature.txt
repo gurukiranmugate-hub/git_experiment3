@@ -1,1 +1,1 @@
-New feature developed in feature branch
+new feature developed in feature-branch
